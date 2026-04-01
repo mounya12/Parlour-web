@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Appointment - Beauty Parlour</title>
+  <link rel="stylesheet" href="booking.css" />
+</head>
+<body>
+  <header>
+    <h1>Book an Appointment</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="booking.html">Book Appointment</a>
+      <a href="appoinment.html">Appointments</a>
+      <a href="billing.html">Billing </a>
+    </nav>
+  </header>
+
+  <section id="booking-section">
+    <h2>Fill the form to book an appointment</h2>
+    <form id="bookingForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="service">Service:</label>
+      <input type="text" id="service" required>
+
+      <label for="date">Date:</label>
+      <input type="date" id="date" required>
+
+      <label for="time">Time:</label>
+      <input type="time" id="time" required>
+
+      <button type="submit">Book Appointment</button>
+    </form>
+  </section>
+  <section id="confirmation" style="display: none;">
+    <h2>Appointment Confirmation</h2>
+    <p id="confirmationMessage"></p>> 
+    </section>
+  <footer>
+    <p>For Appointments: Call 83019 87580 | 99498 93584</p>
+  </footer>
+
+  <script src="booking.js"></script>
+</body>
+</html>

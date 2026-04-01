@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Billing - Beauty Parlour</title>
+  <link rel="stylesheet" href="billing.css" />
+</head>
+<body>
+  <header>
+    <h1>Billing</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="booking.html">Book Appointment</a>
+      <a href="services.html">Services</a>
+      <a href="billing.html">Billing</a>
+    </nav>
+  </header>
+
+  <section id="billing-section">
+    <h2>Generate Invoice</h2>
+    <div id="invoice">
+      <p><strong>Customer:</strong> <span id="customer-name">Name</span></p>
+      <p><strong>Services:</strong> <span id="service-list">Services</span></p>
+      <p><strong>Base Amount:</strong> <span id="base-amount">₹0.00</span></p>
+      <p><strong>GST (18%):</strong> <span id="gst-amount">₹0.00</span></p>
+      <p><strong>Total with GST:</strong> <span id="total-with-gst">₹0.00</span></p>
+    </div>
+    <button id="print-invoice" style="display:none;">Print Invoice</button>
+  </section>
+
+  <footer>
+    <p>&copy; For Appointments: Call 83019 87580 | 99498 93584</p>
+  </footer>
+
+  <script src="billing.js"></script>
+</body>
+</html>

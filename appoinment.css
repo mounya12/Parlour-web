@@ -1,0 +1,80 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #fff0f5;
+  }
+  
+  header {
+    background-color: #f06292;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+  }
+  
+  nav {
+    margin-top: 10px;
+  }
+  
+  nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+  #appointments-list {
+    flex-grow: 1;
+    padding: 2rem;
+  }
+  
+  #appointments-list h2 {
+    text-align: center;
+    color: #880e4f;
+  }
+  
+  #appointmentRecords {
+    max-width: 800px;
+    margin: 0 auto;
+    list-style: none;
+    padding: 0;
+  }
+  
+  #appointmentRecords li {
+    background: #ffe4ec;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  #appointmentRecords button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #d81b60;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  #appointmentRecords button:hover {
+    background-color: #ad1457;
+  }
+  
+  footer {
+    background-color: #f06292;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    position: relative;
+    margin-top: auto;
+  }
+  

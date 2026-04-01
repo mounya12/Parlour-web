@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - Parlour Management System</title>
+    <link rel="stylesheet" href="analytics.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> <!-- Chart.js Library -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img id="logo" src="logo.jpg" alt="Parlour Logo">
+            <h1>Parlour Analytics</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="appoinment.html"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+                <li><a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a></li>
+                <li><a href="staff.html"><i class="fas fa-user-tie"></i> Staff</a></li>
+                <li><a href="billing.html"><i class="fas fa-file-invoice-dollar"></i> Billing</a></li>
+                <li><a href="analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="analytics">
+            <h2>Parlour Performance Overview</h2>
+            
+            <div class="chart-container">
+                <h3>Monthly Revenue (₹)</h3>
+                <canvas id="revenueChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h3>Appointments Trend</h3>
+                <canvas id="appointmentsChart"></canvas>
+            </div>
+            
+            <div class="chart-container">
+                <h3>Popular Services</h3>
+                <canvas id="servicesChart"></canvas>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Parlour Management System. All Rights Reserved.</p>
+    </footer>
+
+    <script src="analytics.js"></script>
+</body>
+</html>

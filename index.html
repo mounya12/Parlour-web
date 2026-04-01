@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parlour Management System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="logo.jpg" alt="Parlour Logo" id="logo">
+            <h1>Parlour Management System</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="appoinment.html"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+                <li><a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a></li>
+                <li><a href="staff.html"><i class="fas fa-user-tie"></i> Staff</a></li>
+                <li><a href="billing.html"><i class="fas fa-file-invoice-dollar"></i> Billing</a></li>
+                <li><a href="analytics.html"><i class="fas fa-chart-line"></i> Analytics</a></li>
+                <li id="userGreeting"></li>
+                <li><a href="login.html" id="loginBtn"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                <li><a href="#" id="logoutBtn" style="display: none;"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Banner Section -->
+    <section id="banner">
+        <img src="banner.jpg" alt="Beauty Parlour Banner">
+        <div class="banner-text"><br><br><br><br><br><br><br><br><br><br>
+            <h2>Welcome to Our Beauty Parlour</h2>
+            <p>Experience the best beauty services with expert professionals.</p>
+            <a href="booking.html" class="btn">Book an Appointment</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="service-container">
+            <div class="service">
+                <img src="facial.jpg" alt="Facial" class="service-img" data-service="facial">
+                <h3>Facial & Skincare</h3>
+                <p>Get glowing skin with our premium facial treatments.</p>
+                <p class="service-description"></p> <!-- New description container -->
+            </div>
+            <div class="service">
+                <img src="hairstyling.jpg" alt="Haircut" class="service-img" data-service="hairstyling">
+                <h3>Hair Styling</h3>
+                <p>Trendy haircuts & professional styling for all occasions.</p>
+                <p class="service-description"></p> <!-- New description container -->
+            </div>
+            <div class="service">
+                <img src="manicure.jpg" alt="Manicure" class="service-img" data-service="manicure">
+                <h3>Manicure & Pedicure</h3>
+                <p>Relaxing nail treatments for beautiful hands and feet.</p>
+                <p class="service-description"></p> <!-- New description container -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section id="contact">
+        <p><i class="fas fa-phone"></i> For Appointments: Call <a href="tel:+918301987580">83019 87580</a> | <a href="tel:+919949893584">99498 93584</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Parlour Management System. All Rights Reserved.</p>
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>

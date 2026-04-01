@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensures body takes full height */
+  }
+  
+  header {
+    background-color: #f06292;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+  }
+  
+  nav a {
+    margin: 0 1rem;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  h2 {
+    text-align: center;
+    margin-top: 2rem;
+  }
+  
+  #booking-section {
+    padding: 2rem;
+    flex-grow: 1; /* Allows section to expand and take up remaining space */
+  }
+  
+  form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  label {
+    font-weight: bold;
+  }
+  
+  input {
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  button {
+    padding: 12px 20px;
+    font-size: 1.2rem;
+    background-color: #3f51b5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  button:hover {
+    background-color: #303f9f;
+  }
+  
+  footer {
+    background-color: #f06292;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    position: relative;
+    margin-top: auto; /* Ensures footer stays at the bottom */
+  }
+  

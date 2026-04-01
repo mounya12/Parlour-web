@@ -1,0 +1,115 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #fff0f5; /* Light pinkish background */
+  }
+  
+  /* Header Styles */
+  header {
+    background-color: #f06292; /* Soft pink */
+    color: white;
+    padding: 1rem;
+    text-align: center;
+  }
+  
+  /* Navigation bar */
+  nav {
+    margin-top: 10px;
+  }
+  
+  nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Billing Page Content */
+  #invoice {
+    flex-grow: 1;
+    padding: 2rem;
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  #invoice h2 {
+    text-align: center;
+    color: #880e4f; /* Dark pink */
+    font-size: 2em;
+    margin-bottom: 20px;
+  }
+  
+  #invoice p {
+    font-size: 1.2em;
+    color: #555;
+    margin-bottom: 15px;
+  }
+  
+  #invoice p strong {
+    color: #333;
+  }
+  
+  #invoice button {
+    background-color: #d81b60; /* Bright pink */
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.2em;
+    cursor: pointer;
+    border-radius: 5px;
+    display: block;
+    margin: 20px auto;
+    transition: background-color 0.3s ease;
+  }
+  
+  #invoice button:hover {
+    background-color: #ad1457; /* Darker pink */
+  }
+  
+  /* Footer Styles */
+  footer {
+    background-color: #f06292; /* Soft pink */
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    position: relative;
+    margin-top: auto;
+  }
+  
+  /* Mobile Responsiveness */
+  @media (max-width: 768px) {
+    body {
+      font-size: 14px;
+    }
+  
+    #invoice {
+      padding: 15px;
+      width: 90%;
+    }
+  
+    #invoice h2 {
+      font-size: 1.8em;
+    }
+  
+    #invoice p {
+      font-size: 1em;
+    }
+  
+    #invoice button {
+      padding: 10px 25px;
+      font-size: 1em;
+    }
+  }
+  
